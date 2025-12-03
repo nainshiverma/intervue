@@ -10,14 +10,14 @@ import { Button } from "../../../../components/ui/button";
 import Link from "next/link";
 
 
-// ✅ params is now a Promise in Next.js 15 — we must unwrap it
+// params is now a Promise in Next.js 15 — we must unwrap it
 function Interview({ params }) {
   const [interviewId, setInterviewId] = useState(null);
   const [interviewData, setInterviewData]= useState(null);
   const [webCamEnabled , setwebCamEnabled]=useState(false);
 
 
-  // ✅ Unwrap the params Promise
+  // Unwrap the params Promise
   useEffect(() => {
     async function unwrapParams() {
       const resolvedParams = await params;
@@ -26,7 +26,7 @@ function Interview({ params }) {
     unwrapParams();
   }, [params]);
 
-  // ✅ Fetch DB data once interviewId is ready
+  // Fetch DB data once interviewId is ready
   useEffect(() => {
     if (interviewId) {
       GetInterviewDetails(interviewId);

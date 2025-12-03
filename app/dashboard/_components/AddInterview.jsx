@@ -35,7 +35,7 @@ function AddInterview() {
     e.preventDefault();
     setLoading(true);
 
-    let MockJsonResp = null; // ✅ FIXED: Declare variable
+    let MockJsonResp = null; 
 
     const InputPrompt = `
       You are an AI that generates structured JSON only.

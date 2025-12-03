@@ -14,7 +14,7 @@ import { Button } from "../../../../../components/ui/button";
 import { useRouter } from "next/navigation";
 
 export default function Feedback({ params }) {
-  // ✅ Unwrap params the new Next.js way
+  // Unwrap params the new Next.js way
   const { interviewId } = React.use(params);
 
   const [feedbackList, setFeedbackList] = useState([]);
