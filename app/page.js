@@ -102,21 +102,21 @@ export default function Home() {
           <div className="flex gap-4 justify-center mt-4">
             <Link
               href="/sign-in"
-              className="bg-white text-black px-6 py-3 rounded-lg font-semibold hover:bg-gray-200"
+              className="bg-white text-black px-6 py-3 rounded-lg font-semibold hover:bg-blue-900"
             >
               Sign In
             </Link>
 
             <Link
               href="/sign-up"
-              className="bg-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-700"
+              className="bg-white text-black px-6 py-3 rounded-lg font-semibold hover:bg-blue-900"
             >
               Sign Up
             </Link>
 
             <Link
               href={user ? "/dashboard" : "/sign-in"}
-              className="bg-green-600 px-6 py-3 rounded-lg font-semibold hover:bg-green-700"
+              className="bg-white text-black px-6 py-3 rounded-lg font-semibold hover:bg-blue-900"
             >
               Dashboard
             </Link>
