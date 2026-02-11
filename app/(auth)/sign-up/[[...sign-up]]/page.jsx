@@ -22,7 +22,7 @@ export default function Page() {
             <div className="max-w-xs text-white">
               <h2 className="mb-2 text-2xl font-semibold">MOCKER AI</h2>
               <p className="text-sm opacity-90">
-                Mocker.ai helps you practice interviews with AI — improve communication, body
+                Mocker.ai helps you practice interviews with AI—improve communication, body
                 language, and confidence to land your dream job.
               </p>
             </div>

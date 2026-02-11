@@ -5,7 +5,6 @@ import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 
 
-
 function Header() {
     const path=usePathname();
     useEffect(()=>{
